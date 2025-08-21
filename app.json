@@ -1,12 +1,11 @@
 {
   "expo": {
-    "name": "estacionamiento",
+    "name": "UTM242021TI",
     "slug": "estacionamiento",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
-    "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
@@ -20,15 +19,22 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.yaquicalderon.utm242021ti"
     },
     "web": {
       "favicon": "./assets/favicon.png"
     },
     "extra": {
       "eas": {
-        "projectId": "ffbab277-3377-4aae-9550-95210da253d9"
+        "projectId": "2d4ec6a7-ffc1-4aa7-93fe-3042170edb0a"
       }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/2d4ec6a7-ffc1-4aa7-93fe-3042170edb0a"
     }
   }
 }

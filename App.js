@@ -3,6 +3,7 @@ import Navegacion from './app/navigations/Navegacion';
 import { firebaseApp } from './app/utils/firebase';
 import firebase from 'firebase/compat/app';
 import 'firebase/compat/auth';
+import WebCompatibilityWrapper from './app/components/WebCompatibilityWrapper';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -24,5 +25,9 @@ export default function App() {
     return null; 
   }
 
-  return <Navegacion />;
+  return (
+    <WebCompatibilityWrapper>
+      <Navegacion />
+    </WebCompatibilityWrapper>
+  );
 }
